@@ -1,0 +1,14 @@
+*.pyc
+__pycache__/
+.DS_Store
+*.ipynb_checkpoints
+.env
+GROQ_API_KEY
+.venv/
+.venv
+venv/
+env/
+.vscode/
+# Ignore most JSON files, but keep evaluation results
+**/node_modules/
+*.png

@@ -1,0 +1,24 @@
+ERROR ANALYSIS - Detailed Examples
+================================================================================
+
+Error #1
+True Label: reaction
+Predicted: hot_take
+Source: Post-game: Frustration
+Text: I hate this team. Why do I watch this?
+--------------------------------------------------------------------------------
+
+Error #2
+True Label: hot_take
+Predicted: reaction
+Source: Post: Jokic MVP take
+Text: Nikola Jokic isn't the MVP because his defense is too bad. You can't be MVP if you're a liability on that end.
+--------------------------------------------------------------------------------
+
+Error #3
+True Label: hot_take
+Predicted: analysis
+Source: Post: AD legacy ranking
+Text: Anthony Davis is the most underrated all-time power forward. He should be in the conversation with Duncan and Garnett.
+--------------------------------------------------------------------------------
+
